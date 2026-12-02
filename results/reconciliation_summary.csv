@@ -1,0 +1,6 @@
+exception_type,severity,owner,providers,ytd_charges_at_risk
+Terminated in HR but active in billing,Critical,Revenue Cycle + HR,10,5432056.0
+Credentialed but missing from HR (or NPI unmatched),High,HR,15,7033115.0
+HR department differs from credentialing,Medium,Department administrator,25,0.0
+Duplicate billing records,Medium,Revenue Cycle,8,2131365.0
+"Active in HR, not set up in billing",Low,Department administrator,28,0.0

@@ -1,0 +1,87 @@
+npi,last_name,first_name,exception_type,severity,owner,ytd_charges
+1437280518,MOORE,PRIYA,Terminated in HR but active in billing,Critical,Revenue Cycle + HR,156049.29
+1692124476,KHAN,MAYA,Terminated in HR but active in billing,Critical,Revenue Cycle + HR,652818.11
+1693406088,LOPEZ,KENJI,Terminated in HR but active in billing,Critical,Revenue Cycle + HR,650444.18
+2157173206,PATEL,SOFIA,Terminated in HR but active in billing,Critical,Revenue Cycle + HR,883101.25
+2214895130,CHEN,LUCAS,Terminated in HR but active in billing,Critical,Revenue Cycle + HR,438565.29
+2317810804,CHEN,MAYA,Terminated in HR but active in billing,Critical,Revenue Cycle + HR,574928.48
+2603669096,LEE,ELENA,Terminated in HR but active in billing,Critical,Revenue Cycle + HR,568986.66
+2633312790,SINGH,RYAN,Terminated in HR but active in billing,Critical,Revenue Cycle + HR,898998.07
+2829310277,LEE,AVA,Terminated in HR but active in billing,Critical,Revenue Cycle + HR,81276.64
+2902771676,GARCIA,LIAM,Terminated in HR but active in billing,Critical,Revenue Cycle + HR,526887.7
+1047095215,SINGH,LUCAS,Credentialed but missing from HR (or NPI unmatched),High,HR,243954.7
+1385695576,TORRES,LEAH,Credentialed but missing from HR (or NPI unmatched),High,HR,534417.8
+1455812234,JOHNSON,ELENA,Credentialed but missing from HR (or NPI unmatched),High,HR,140008.08
+1552578282,KIM,LUCAS,Credentialed but missing from HR (or NPI unmatched),High,HR,714914.8
+1553419288,SHAH,ARJUN,Credentialed but missing from HR (or NPI unmatched),High,HR,65411.01
+1570165807,DAVIS,LUCAS,Credentialed but missing from HR (or NPI unmatched),High,HR,630026.06
+1599293788,SHAH,LUCAS,Credentialed but missing from HR (or NPI unmatched),High,HR,170818.83
+1765918036,ALI,SOFIA,Credentialed but missing from HR (or NPI unmatched),High,HR,291855.17
+1766177111,MOORE,MEI,Credentialed but missing from HR (or NPI unmatched),High,HR,173746.66
+1891190831,RIVERA,SOFIA,Credentialed but missing from HR (or NPI unmatched),High,HR,801232.08
+2148465646,JOHNSON,KENJI,Credentialed but missing from HR (or NPI unmatched),High,HR,837637.28
+2444328308,WONG,MATEO,Credentialed but missing from HR (or NPI unmatched),High,HR,431713.53
+2496499098,LOPEZ,NOAH,Credentialed but missing from HR (or NPI unmatched),High,HR,600029.03
+2565044817,LOPEZ,NORA,Credentialed but missing from HR (or NPI unmatched),High,HR,775780.84
+2735866297,GARCIA,ELENA,Credentialed but missing from HR (or NPI unmatched),High,HR,621568.73
+2959310345,CHEN,MAYA,HR department differs from credentialing,Medium,Department administrator,0
+1252880954,PATEL,RYAN,HR department differs from credentialing,Medium,Department administrator,0
+2026064743,CLARK,DANIEL,HR department differs from credentialing,Medium,Department administrator,0
+1098050093,TORRES,RYAN,HR department differs from credentialing,Medium,Department administrator,0
+2240824005,RIVERA,KENJI,HR department differs from credentialing,Medium,Department administrator,0
+2409097435,MARTINEZ,MATEO,HR department differs from credentialing,Medium,Department administrator,0
+2160481752,ALI,GRACE,HR department differs from credentialing,Medium,Department administrator,0
+2527758413,GARCIA,DANIEL,HR department differs from credentialing,Medium,Department administrator,0
+2956878336,GARCIA,MATEO,HR department differs from credentialing,Medium,Department administrator,0
+1640391060,GARCIA,OMAR,HR department differs from credentialing,Medium,Department administrator,0
+1431069032,GARCIA,SOFIA,HR department differs from credentialing,Medium,Department administrator,0
+2033173933,CHEN,ELENA,HR department differs from credentialing,Medium,Department administrator,0
+1627136116,SINGH,NOAH,HR department differs from credentialing,Medium,Department administrator,0
+1491778506,ALI,RYAN,HR department differs from credentialing,Medium,Department administrator,0
+2528953922,RIVERA,ELENA,HR department differs from credentialing,Medium,Department administrator,0
+1901001671,KIM,ELENA,HR department differs from credentialing,Medium,Department administrator,0
+2447012040,SINGH,OMAR,HR department differs from credentialing,Medium,Department administrator,0
+1735160917,KHAN,AISHA,HR department differs from credentialing,Medium,Department administrator,0
+2064842299,PATEL,GRACE,HR department differs from credentialing,Medium,Department administrator,0
+1108099692,NGUYEN,SOFIA,HR department differs from credentialing,Medium,Department administrator,0
+1329832483,DAVIS,PRIYA,HR department differs from credentialing,Medium,Department administrator,0
+1178078238,LEE,MEI,HR department differs from credentialing,Medium,Department administrator,0
+1214958708,PATEL,PRIYA,HR department differs from credentialing,Medium,Department administrator,0
+2787956541,SHAH,LUCAS,HR department differs from credentialing,Medium,Department administrator,0
+2371834401,ALI,LUCAS,HR department differs from credentialing,Medium,Department administrator,0
+1067883177,JOHNSON,NOAH,Duplicate billing records,Medium,Revenue Cycle,84239.82
+1365199417,GARCIA,AVA,Duplicate billing records,Medium,Revenue Cycle,180308.83
+1404157475,LOPEZ,SOFIA,Duplicate billing records,Medium,Revenue Cycle,69908.48
+1546291489,SINGH,ELENA,Duplicate billing records,Medium,Revenue Cycle,406409.5
+1588916373,WONG,OMAR,Duplicate billing records,Medium,Revenue Cycle,155214.37
+2577908272,CHEN,ETHAN,Duplicate billing records,Medium,Revenue Cycle,703058.99
+2837770140,WONG,ARJUN,Duplicate billing records,Medium,Revenue Cycle,357392.67
+2874034509,BROWN,MEI,Duplicate billing records,Medium,Revenue Cycle,174832.54
+1085076986,BROWN,DANIEL,"Active in HR, not set up in billing",Low,Department administrator,0
+1196565232,GARCIA,GRACE,"Active in HR, not set up in billing",Low,Department administrator,0
+1279371458,KIM,ETHAN,"Active in HR, not set up in billing",Low,Department administrator,0
+1461872347,PATEL,ELENA,"Active in HR, not set up in billing",Low,Department administrator,0
+1474350315,DAVIS,ARJUN,"Active in HR, not set up in billing",Low,Department administrator,0
+1591365170,LEE,RYAN,"Active in HR, not set up in billing",Low,Department administrator,0
+1659401396,PATEL,LEAH,"Active in HR, not set up in billing",Low,Department administrator,0
+1845146277,BROWN,AVA,"Active in HR, not set up in billing",Low,Department administrator,0
+1866929668,LEE,ETHAN,"Active in HR, not set up in billing",Low,Department administrator,0
+2086803477,RIVERA,ELENA,"Active in HR, not set up in billing",Low,Department administrator,0
+2114262589,KHAN,ETHAN,"Active in HR, not set up in billing",Low,Department administrator,0
+2182037780,MOORE,NORA,"Active in HR, not set up in billing",Low,Department administrator,0
+2242388496,ALI,DANIEL,"Active in HR, not set up in billing",Low,Department administrator,0
+2287431524,BROWN,AISHA,"Active in HR, not set up in billing",Low,Department administrator,0
+2298259526,MOORE,ELENA,"Active in HR, not set up in billing",Low,Department administrator,0
+2319314912,NGUYEN,LEAH,"Active in HR, not set up in billing",Low,Department administrator,0
+2396907844,LEE,LUCAS,"Active in HR, not set up in billing",Low,Department administrator,0
+2498926650,GARCIA,LEAH,"Active in HR, not set up in billing",Low,Department administrator,0
+2552314918,SINGH,SOFIA,"Active in HR, not set up in billing",Low,Department administrator,0
+2569092754,KHAN,OMAR,"Active in HR, not set up in billing",Low,Department administrator,0
+2608331817,MARTINEZ,MATEO,"Active in HR, not set up in billing",Low,Department administrator,0
+2647436718,WONG,ARJUN,"Active in HR, not set up in billing",Low,Department administrator,0
+2685662464,CLARK,ETHAN,"Active in HR, not set up in billing",Low,Department administrator,0
+2758917837,NGUYEN,MATEO,"Active in HR, not set up in billing",Low,Department administrator,0
+2853615302,KIM,MEI,"Active in HR, not set up in billing",Low,Department administrator,0
+2872774346,LEE,NORA,"Active in HR, not set up in billing",Low,Department administrator,0
+2884443104,ALI,ELENA,"Active in HR, not set up in billing",Low,Department administrator,0
+2885102725,KIM,DANIEL,"Active in HR, not set up in billing",Low,Department administrator,0

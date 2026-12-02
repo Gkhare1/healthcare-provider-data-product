@@ -1,0 +1,7 @@
+rule_id,dimension,description,failed,total
+DQ-01,Completeness,HR record has an NPI,1,488
+DQ-02,Validity,"HR NPI is stored as exactly 10 digits (no dashes, no missing digits)",6,488
+DQ-03,Uniqueness,One billing record per NPI,8,472
+DQ-04,Consistency,HR department matches credentialing department,25,485
+DQ-05,Consistency,Providers active in billing are active in HR,25,464
+DQ-06,Completeness,Every credentialed provider exists in HR,15,500

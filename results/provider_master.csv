@@ -1,0 +1,501 @@
+npi,first_name,last_name,specialty,department,employment_status,in_credentialing,in_hr,in_billing,billing_records,ytd_charges
+1003354218,ELENA,TORRES,Psychiatry,Psychiatry,Active,1,1,1,1,509845.28
+1010276214,PRIYA,DAVIS,Orthopedic Surgery,Surgery,Active,1,1,1,1,876233.17
+1014388890,LEAH,CHEN,Diagnostic Radiology,Radiology,Active,1,1,1,1,119655.09
+1034414486,KENJI,SINGH,Psychiatry,Psychiatry,Active,1,1,1,1,865143.78
+1037183765,LUCAS,SINGH,Diagnostic Radiology,Radiology,Active,1,1,1,1,475367.52
+1043006844,NORA,DAVIS,Psychiatry,Psychiatry,Active,1,1,1,1,159977.41
+1047095215,LUCAS,SINGH,Urology,Surgery,,1,0,1,1,243954.7
+1049082401,LUCAS,CHEN,Diagnostic Radiology,Radiology,Active,1,1,1,1,605100.02
+1053950246,LIAM,JOHNSON,Nephrology,Medicine,Active,1,1,1,1,75298.49
+1064474210,PRIYA,LOPEZ,General Surgery,Surgery,Active,1,1,1,1,731748.07
+1067383020,NORA,RIVERA,Internal Medicine,Medicine,Active,1,1,1,1,431426.35
+1067883177,NOAH,JOHNSON,Pediatrics,Pediatrics,Active,1,1,1,2,84239.82
+1069804205,LUCAS,LOPEZ,Psychiatry,Psychiatry,Active,1,1,1,1,764581.57
+1070296672,AVA,WONG,Neonatology,Pediatrics,Active,1,1,1,1,365747.25
+1075452791,NORA,SINGH,Internal Medicine,Medicine,Active,1,1,1,1,628147.45
+1085076986,DANIEL,BROWN,Pediatrics,Pediatrics,Active,1,1,0,0,0
+1087059329,MEI,SHAH,Orthopedic Surgery,Surgery,Active,1,1,1,1,551180.61
+1093248080,DANIEL,GARCIA,Diagnostic Radiology,Radiology,Active,1,1,1,1,340122.06
+1094777525,LIAM,BROWN,Diagnostic Radiology,Radiology,Active,1,1,1,1,672669.11
+1096789940,LIAM,MARTINEZ,General Surgery,Surgery,Active,1,1,1,1,867149.29
+1097289627,ARJUN,NGUYEN,Psychiatry,Psychiatry,Active,1,1,1,1,484920.87
+1098050093,RYAN,TORRES,Pediatrics,Psychiatry,Active,1,1,1,1,240481.29
+1100623127,AVA,LOPEZ,Nephrology,Medicine,Active,1,1,1,1,583582.7
+1107522454,LEAH,CHEN,Pediatrics,Pediatrics,Active,1,1,1,1,192274.42
+1108099692,SOFIA,NGUYEN,Neonatology,Surgery,Active,1,1,1,1,882818.2
+1118233984,GRACE,MARTINEZ,Diagnostic Radiology,Radiology,Active,1,1,1,1,556216.58
+1120735646,RYAN,MARTINEZ,Cardiology,Medicine,Active,1,1,1,1,769336.17
+1129087817,LUCAS,GARCIA,Neonatology,Pediatrics,Active,1,1,1,1,498716.49
+1136565193,KENJI,JOHNSON,Psychiatry,Psychiatry,Active,1,1,1,1,648440.55
+1138633833,LEAH,SHAH,Urology,Surgery,Active,1,1,1,1,85523.27
+1145561688,MAYA,RIVERA,Neonatology,Pediatrics,Active,1,1,1,1,434810.37
+1147195972,LEAH,DAVIS,Orthopedic Surgery,Surgery,Active,1,1,1,1,622134.82
+1154479624,AISHA,MARTINEZ,Neonatology,Pediatrics,Active,1,1,1,1,597297.45
+1164334728,PRIYA,TORRES,Psychiatry,Psychiatry,Active,1,1,1,1,136283.0
+1168733958,LIAM,NGUYEN,Diagnostic Radiology,Radiology,Active,1,1,1,1,661048.46
+1175186364,SOFIA,LEE,Psychiatry,Psychiatry,Active,1,1,1,1,424067.96
+1178078238,MEI,LEE,Nephrology,Pediatrics,Active,1,1,1,1,53637.36
+1183842511,ARJUN,MARTINEZ,Psychiatry,Psychiatry,Active,1,1,1,1,351954.83
+1185156910,MEI,RIVERA,Psychiatry,Psychiatry,Active,1,1,1,1,91353.39
+1189092756,SOFIA,JOHNSON,Orthopedic Surgery,Surgery,Active,1,1,1,1,172694.25
+1191485642,ELENA,LEE,Psychiatry,Psychiatry,Active,1,1,1,1,815244.19
+1196565232,GRACE,GARCIA,Internal Medicine,Medicine,Active,1,1,0,0,0
+1204179299,MAYA,KIM,General Surgery,Surgery,Active,1,1,1,1,468912.19
+1204899649,PRIYA,LOPEZ,Psychiatry,Psychiatry,Active,1,1,1,1,530757.64
+1214958708,PRIYA,PATEL,Neonatology,Surgery,Active,1,1,1,1,642016.45
+1223423215,DANIEL,KIM,Internal Medicine,Medicine,Active,1,1,1,1,446598.72
+1225579410,OMAR,SINGH,Internal Medicine,Medicine,Active,1,1,1,1,726734.96
+1234785198,ELENA,GARCIA,Psychiatry,Psychiatry,Active,1,1,1,1,800636.65
+1238780039,NORA,RIVERA,Psychiatry,Psychiatry,Active,1,1,1,1,187203.86
+1241098817,SOFIA,CLARK,Neonatology,Pediatrics,Active,1,1,1,1,522422.06
+1249035217,ARJUN,MARTINEZ,Cardiology,Medicine,Active,1,1,1,1,536000.04
+1250392614,LUCAS,SHAH,Pediatrics,Pediatrics,Active,1,1,1,1,717070.87
+1252056647,AISHA,BROWN,Psychiatry,Psychiatry,Active,1,1,1,1,643664.91
+1252880954,RYAN,PATEL,Pediatrics,Radiology,Active,1,1,1,1,184814.65
+1261117802,AVA,WONG,Nephrology,Medicine,Active,1,1,1,1,548246.79
+1267888612,AVA,GARCIA,Orthopedic Surgery,Surgery,Active,1,1,1,1,676885.47
+1268424508,KENJI,CLARK,Psychiatry,Psychiatry,Active,1,1,1,1,203431.8
+1276773599,PRIYA,SINGH,Nephrology,Medicine,Active,1,1,1,1,121638.78
+1277561852,SOFIA,KHAN,Orthopedic Surgery,Surgery,Active,1,1,1,1,152736.46
+1279371458,ETHAN,KIM,Diagnostic Radiology,Radiology,Active,1,1,0,0,0
+1279611432,OMAR,GARCIA,Nephrology,Medicine,Active,1,1,1,1,809059.37
+1281206791,RYAN,RIVERA,General Surgery,Surgery,Active,1,1,1,1,334416.4
+1287083178,PRIYA,KHAN,Diagnostic Radiology,Radiology,Active,1,1,1,1,144291.22
+1293333468,NORA,PATEL,Diagnostic Radiology,Radiology,Active,1,1,1,1,479049.28
+1296685161,NOAH,SHAH,Pediatrics,Pediatrics,Active,1,1,1,1,757394.64
+1302992288,LIAM,ALI,Diagnostic Radiology,Radiology,Active,1,1,1,1,181093.27
+1303477867,DANIEL,NGUYEN,Internal Medicine,Medicine,Active,1,1,1,1,582352.54
+1307053458,AISHA,TORRES,Orthopedic Surgery,Surgery,Active,1,1,1,1,564853.25
+1307681043,LIAM,MOORE,Internal Medicine,Medicine,Active,1,1,1,1,58141.82
+1308330160,MEI,LEE,Psychiatry,Psychiatry,Active,1,1,1,1,806771.44
+1310890714,GRACE,NGUYEN,Diagnostic Radiology,Radiology,Active,1,1,1,1,357251.07
+1316179906,LUCAS,SHAH,General Surgery,Surgery,Active,1,1,1,1,783780.91
+1320616323,MATEO,BROWN,Orthopedic Surgery,Surgery,Active,1,1,1,1,537100.23
+1329832483,PRIYA,DAVIS,Diagnostic Radiology,Surgery,Active,1,1,1,1,126257.84
+1332309826,NOAH,MARTINEZ,Diagnostic Radiology,Radiology,Active,1,1,1,1,806536.69
+1339452280,KENJI,SINGH,Psychiatry,Psychiatry,Active,1,1,1,1,152240.7
+1349446652,AISHA,BROWN,General Surgery,Surgery,Active,1,1,1,1,441795.74
+1352904225,KENJI,BROWN,Psychiatry,Psychiatry,Active,1,1,1,1,357508.21
+1356939292,AVA,DAVIS,Diagnostic Radiology,Radiology,Active,1,1,1,1,519017.41
+1365199417,AVA,GARCIA,General Surgery,Surgery,Active,1,1,1,2,180308.83
+1369003433,PRIYA,BROWN,Neonatology,Pediatrics,Active,1,1,1,1,384276.33
+1371162417,NOAH,SHAH,Neonatology,Pediatrics,Active,1,1,1,1,105291.92
+1372138655,KENJI,MOORE,Urology,Surgery,Active,1,1,1,1,171091.47
+1380003073,OMAR,WONG,Internal Medicine,Medicine,Active,1,1,1,1,452352.23
+1380468276,OMAR,DAVIS,Diagnostic Radiology,Radiology,Active,1,1,1,1,270680.81
+1385695576,LEAH,TORRES,Nephrology,Medicine,,1,0,1,1,534417.8
+1395211174,MATEO,PATEL,Urology,Surgery,Active,1,1,1,1,377291.38
+1404157475,SOFIA,LOPEZ,Neonatology,Pediatrics,Active,1,1,1,2,69908.48
+1410369718,NOAH,LEE,Pediatrics,Pediatrics,Active,1,1,1,1,342533.76
+1412478269,MAYA,CHEN,Psychiatry,Psychiatry,Active,1,1,1,1,316640.95
+1414183289,MEI,WONG,Psychiatry,Psychiatry,Active,1,1,1,1,648845.98
+1417248253,MAYA,CHEN,Orthopedic Surgery,Surgery,Active,1,1,1,1,326433.84
+1424154155,ETHAN,NGUYEN,Orthopedic Surgery,Surgery,Active,1,1,1,1,466109.91
+1424375404,PRIYA,MARTINEZ,Psychiatry,Psychiatry,Active,1,1,1,1,243770.4
+1428364404,KENJI,ALI,Pediatrics,Pediatrics,Active,1,1,1,1,536569.99
+1430107130,MATEO,DAVIS,Orthopedic Surgery,Surgery,Active,1,1,1,1,229030.31
+1431069032,SOFIA,GARCIA,Pediatrics,Radiology,Active,1,1,1,1,850141.58
+1433218199,DANIEL,NGUYEN,Internal Medicine,Medicine,Active,1,1,1,1,851596.49
+1437280518,PRIYA,MOORE,Pediatrics,Pediatrics,Terminated,1,1,1,1,156049.29
+1443009109,MATEO,LOPEZ,Pediatrics,Pediatrics,Active,1,1,1,1,628471.2
+1443757582,GRACE,RIVERA,Pediatrics,Pediatrics,Active,1,1,1,1,590332.68
+1445655743,ARJUN,GARCIA,General Surgery,Surgery,Active,1,1,1,1,397326.88
+1455623862,LEAH,SHAH,Pediatrics,Pediatrics,Active,1,1,1,1,178869.53
+1455812234,ELENA,JOHNSON,Pediatrics,Pediatrics,,1,0,1,1,140008.08
+1455877161,MATEO,RIVERA,Orthopedic Surgery,Surgery,Active,1,1,1,1,826674.83
+1459375261,MEI,RIVERA,Psychiatry,Psychiatry,Active,1,1,1,1,711767.08
+1461735742,SOFIA,TORRES,Neonatology,Pediatrics,Active,1,1,1,1,567468.74
+1461849923,DANIEL,KIM,Urology,Surgery,Active,1,1,1,1,599029.05
+1461872347,ELENA,PATEL,General Surgery,Surgery,Active,1,1,0,0,0
+1465472268,MATEO,TORRES,Diagnostic Radiology,Radiology,Active,1,1,1,1,454460.34
+1465840449,LEAH,ALI,Urology,Surgery,Active,1,1,1,1,122448.78
+1466513649,LUCAS,SHAH,Orthopedic Surgery,Surgery,Active,1,1,1,1,553651.15
+1474350315,ARJUN,DAVIS,Psychiatry,Psychiatry,Active,1,1,0,0,0
+1480396526,ETHAN,CHEN,Urology,Surgery,Active,1,1,1,1,722523.15
+1487632907,MATEO,SHAH,Urology,Surgery,Active,1,1,1,1,216673.77
+1491778506,RYAN,ALI,Psychiatry,Pediatrics,Active,1,1,1,1,230746.16
+1494519832,PRIYA,LEE,Diagnostic Radiology,Radiology,Active,1,1,1,1,337558.08
+1503056412,SOFIA,ALI,Psychiatry,Psychiatry,Active,1,1,1,1,798770.19
+1507146110,PRIYA,MARTINEZ,Psychiatry,Psychiatry,Terminated,1,1,0,0,0
+1514770530,KENJI,LOPEZ,Pediatrics,Pediatrics,Active,1,1,1,1,230841.01
+1520904214,AISHA,KHAN,Neonatology,Pediatrics,Active,1,1,1,1,533736.9
+1531003303,MATEO,JOHNSON,Psychiatry,Psychiatry,Active,1,1,1,1,481209.87
+1536541950,NOAH,TORRES,Diagnostic Radiology,Radiology,Active,1,1,1,1,684521.86
+1545991022,ETHAN,MOORE,Pediatrics,Pediatrics,Active,1,1,1,1,418961.44
+1546291489,ELENA,SINGH,Psychiatry,Psychiatry,Active,1,1,1,2,406409.5
+1547807747,AVA,DAVIS,Psychiatry,Psychiatry,Active,1,1,1,1,156735.64
+1552578282,LUCAS,KIM,General Surgery,Surgery,,1,0,1,1,714914.8
+1553419288,ARJUN,SHAH,Neonatology,Pediatrics,,1,0,1,1,65411.01
+1553714787,MEI,MOORE,Psychiatry,Psychiatry,Active,1,1,1,1,429239.47
+1555438401,GRACE,WONG,General Surgery,Surgery,Active,1,1,1,1,503975.89
+1570165807,LUCAS,DAVIS,Diagnostic Radiology,Radiology,,1,0,1,1,630026.06
+1579050729,SOFIA,WONG,Urology,Surgery,Active,1,1,1,1,497317.26
+1580085144,AVA,CHEN,Neonatology,Pediatrics,Active,1,1,1,1,428400.25
+1581449141,AISHA,WONG,Cardiology,Medicine,Active,1,1,1,1,338963.07
+1588916373,OMAR,WONG,Psychiatry,Psychiatry,Active,1,1,1,2,155214.37
+1590947986,OMAR,GARCIA,Nephrology,Medicine,Active,1,1,1,1,804507.45
+1591365170,RYAN,LEE,General Surgery,Surgery,Active,1,1,0,0,0
+1592962223,MATEO,SHAH,Nephrology,Medicine,Active,1,1,1,1,645671.84
+1598933475,ETHAN,GARCIA,Diagnostic Radiology,Radiology,Active,1,1,1,1,258493.69
+1599293788,LUCAS,SHAH,Neonatology,Pediatrics,,1,0,1,1,170818.83
+1599706292,DANIEL,SHAH,Internal Medicine,Medicine,Active,1,1,1,1,465474.61
+1602563425,NOAH,WONG,General Surgery,Surgery,Active,1,1,1,1,636615.24
+1614973109,SOFIA,SHAH,Neonatology,Pediatrics,Active,1,1,1,1,153978.72
+1615280983,KENJI,SINGH,Nephrology,Medicine,Active,1,1,1,1,852096.41
+1615814872,ELENA,ALI,Orthopedic Surgery,Surgery,Active,1,1,1,1,795212.25
+1617445188,AISHA,PATEL,Psychiatry,Psychiatry,Active,1,1,1,1,852459.13
+1621745961,MAYA,SINGH,Nephrology,Medicine,Active,1,1,1,1,356546.9
+1627136116,NOAH,SINGH,Neonatology,Psychiatry,Active,1,1,1,1,750240.06
+1630097925,OMAR,GARCIA,Pediatrics,Pediatrics,Active,1,1,1,1,715449.35
+1640391060,OMAR,GARCIA,Pediatrics,Surgery,Active,1,1,1,1,270792.99
+1645104633,ELENA,TORRES,Nephrology,Medicine,Active,1,1,1,1,289114.6
+1648408585,NORA,KHAN,Diagnostic Radiology,Radiology,Active,1,1,1,1,322366.49
+1654051535,NOAH,ALI,Diagnostic Radiology,Radiology,Active,1,1,1,1,815177.24
+1655650335,ARJUN,RIVERA,Diagnostic Radiology,Radiology,Active,1,1,1,1,410247.22
+1659401396,LEAH,PATEL,Psychiatry,Psychiatry,Active,1,1,0,0,0
+1662997950,LUCAS,SINGH,Internal Medicine,Medicine,Active,1,1,1,1,465630.21
+1667428605,LUCAS,KHAN,Diagnostic Radiology,Radiology,Active,1,1,1,1,214042.23
+1672400490,MATEO,KIM,Orthopedic Surgery,Surgery,Active,1,1,1,1,269886.65
+1676267655,KENJI,WONG,Internal Medicine,Medicine,Active,1,1,1,1,233244.24
+1678112669,LEAH,KIM,Diagnostic Radiology,Radiology,Active,1,1,1,1,431532.27
+1681818450,NOAH,TORRES,Neonatology,Pediatrics,Active,1,1,1,1,253679.52
+1686508635,RYAN,WONG,Orthopedic Surgery,Surgery,Active,1,1,1,1,866954.83
+1686632666,ARJUN,BROWN,Pediatrics,Pediatrics,Active,1,1,1,1,533008.79
+1686717731,MAYA,CLARK,Psychiatry,Psychiatry,Active,1,1,1,1,610862.66
+1688725880,RYAN,BROWN,Diagnostic Radiology,Radiology,Active,1,1,1,1,381448.75
+1692124476,MAYA,KHAN,Psychiatry,Psychiatry,Terminated,1,1,1,1,652818.11
+1693406088,KENJI,LOPEZ,Psychiatry,Psychiatry,Terminated,1,1,1,1,650444.18
+1702695242,MATEO,MOORE,Internal Medicine,Medicine,Active,1,1,1,1,119537.57
+1705865099,GRACE,TORRES,Diagnostic Radiology,Radiology,Active,1,1,1,1,521879.41
+1710405410,MAYA,SINGH,General Surgery,Surgery,Active,1,1,1,1,746256.31
+1712406598,ELENA,SINGH,Diagnostic Radiology,Radiology,Active,1,1,1,1,213671.97
+1713900532,PRIYA,ALI,General Surgery,Surgery,Active,1,1,1,1,725416.24
+1717477339,PRIYA,MOORE,Orthopedic Surgery,Surgery,Active,1,1,1,1,383872.42
+1718275484,LIAM,GARCIA,Neonatology,Pediatrics,Active,1,1,1,1,286243.08
+1720634595,MAYA,KIM,Internal Medicine,Medicine,Active,1,1,1,1,724994.45
+1723950410,LIAM,SHAH,Diagnostic Radiology,Radiology,Active,1,1,1,1,364908.55
+1729806996,AVA,GARCIA,Diagnostic Radiology,Radiology,Active,1,1,1,1,855275.97
+1735160917,AISHA,KHAN,Diagnostic Radiology,Medicine,Active,1,1,1,1,534707.73
+1742684149,OMAR,MOORE,Internal Medicine,Medicine,Active,1,1,1,1,409334.0
+1745299127,LUCAS,KIM,Nephrology,Medicine,Active,1,1,1,1,191989.35
+1752500748,SOFIA,SHAH,Urology,Surgery,Active,1,1,1,1,379149.85
+1758842524,GRACE,KIM,Internal Medicine,Medicine,Active,1,1,1,1,150349.43
+1758997575,NOAH,KIM,Nephrology,Medicine,Active,1,1,1,1,94943.23
+1759738325,AVA,DAVIS,Pediatrics,Pediatrics,Active,1,1,1,1,363932.25
+1761539661,LEAH,SINGH,Psychiatry,Psychiatry,Active,1,1,1,1,603576.5
+1763655648,AISHA,SHAH,Pediatrics,Pediatrics,Active,1,1,1,1,445100.0
+1765918036,SOFIA,ALI,Orthopedic Surgery,Surgery,,1,0,1,1,291855.17
+1766177111,MEI,MOORE,Internal Medicine,Medicine,,1,0,1,1,173746.66
+1779717754,NOAH,LEE,Urology,Surgery,Active,1,1,1,1,861893.08
+1779979958,MEI,JOHNSON,Cardiology,Medicine,Active,1,1,1,1,883040.01
+1783769387,MATEO,TORRES,General Surgery,Surgery,Active,1,1,1,1,627998.13
+1785158670,ARJUN,BROWN,Psychiatry,Psychiatry,Active,1,1,1,1,252605.33
+1786801120,KENJI,NGUYEN,Neonatology,Pediatrics,Active,1,1,1,1,277367.55
+1792374740,AVA,KHAN,Diagnostic Radiology,Radiology,Active,1,1,1,1,690481.1
+1794738348,RYAN,LOPEZ,Neonatology,Pediatrics,Active,1,1,1,1,792514.41
+1805526963,OMAR,CLARK,Psychiatry,Psychiatry,Active,1,1,1,1,654477.98
+1826886156,ARJUN,LOPEZ,Urology,Surgery,Active,1,1,1,1,121950.75
+1827229927,RYAN,MARTINEZ,Psychiatry,Psychiatry,Active,1,1,1,1,292548.97
+1827718127,LEAH,CLARK,Pediatrics,Pediatrics,Active,1,1,1,1,229222.65
+1828258677,ARJUN,WONG,Urology,Surgery,Active,1,1,1,1,805232.9
+1829922990,MEI,ALI,Pediatrics,Pediatrics,Active,1,1,1,1,798828.48
+1829973761,SOFIA,KIM,Diagnostic Radiology,Radiology,Active,1,1,1,1,104115.75
+1832538171,LEAH,LOPEZ,Psychiatry,Psychiatry,Active,1,1,1,1,105556.53
+1838637944,AVA,SHAH,Psychiatry,Psychiatry,Active,1,1,1,1,308104.11
+1845146277,AVA,BROWN,Nephrology,Medicine,Active,1,1,0,0,0
+1848955435,MATEO,LOPEZ,Cardiology,Medicine,Active,1,1,1,1,94096.4
+1849830223,LIAM,MARTINEZ,Internal Medicine,Medicine,Active,1,1,1,1,853597.2
+1852580012,AVA,DAVIS,General Surgery,Surgery,Active,1,1,1,1,66814.42
+1856945443,NOAH,BROWN,Nephrology,Medicine,Active,1,1,1,1,57958.81
+1866322708,ETHAN,DAVIS,Neonatology,Pediatrics,Active,1,1,1,1,396014.99
+1866929668,ETHAN,LEE,Pediatrics,Pediatrics,Active,1,1,0,0,0
+1868926860,LIAM,SHAH,Neonatology,Pediatrics,Active,1,1,1,1,479097.21
+1879232647,KENJI,LEE,Diagnostic Radiology,Radiology,Active,1,1,1,1,51661.72
+1880199488,KENJI,LOPEZ,Diagnostic Radiology,Radiology,Active,1,1,1,1,540327.25
+1883552311,PRIYA,BROWN,Psychiatry,Psychiatry,Active,1,1,1,1,538373.67
+1886291271,MATEO,MOORE,Internal Medicine,Medicine,Active,1,1,1,1,100076.67
+1891190831,SOFIA,RIVERA,Psychiatry,Psychiatry,,1,0,1,1,801232.08
+1897526772,PRIYA,SHAH,Diagnostic Radiology,Radiology,Active,1,1,1,1,666312.71
+1898364033,RYAN,WONG,Pediatrics,Pediatrics,Active,1,1,1,1,158055.38
+1901001671,ELENA,KIM,Psychiatry,Surgery,Active,1,1,1,1,675525.88
+1902294135,NOAH,CLARK,Diagnostic Radiology,Radiology,Active,1,1,1,1,134400.1
+1910883986,PRIYA,SHAH,Neonatology,Pediatrics,Active,1,1,1,1,672188.24
+1911718223,RYAN,CLARK,Internal Medicine,Medicine,Active,1,1,1,1,753756.39
+1913431619,NOAH,KHAN,Diagnostic Radiology,Radiology,Active,1,1,1,1,615245.97
+1913619395,MATEO,NGUYEN,Urology,Surgery,Active,1,1,1,1,269148.82
+1923309581,GRACE,MOORE,Diagnostic Radiology,Radiology,Active,1,1,1,1,274139.65
+1929831687,RYAN,LOPEZ,Neonatology,Pediatrics,Active,1,1,1,1,469909.62
+1930103100,MEI,GARCIA,Nephrology,Medicine,Active,1,1,1,1,77174.51
+1939325019,PRIYA,BROWN,Nephrology,Medicine,Active,1,1,1,1,695168.46
+1939834309,MAYA,CLARK,Neonatology,Pediatrics,Active,1,1,1,1,626074.29
+1946671165,NORA,BROWN,Diagnostic Radiology,Radiology,Active,1,1,1,1,409908.87
+1947072009,ELENA,BROWN,Internal Medicine,Medicine,Active,1,1,1,1,581451.07
+1954198762,SOFIA,MARTINEZ,Internal Medicine,Medicine,Active,1,1,1,1,314184.98
+1961367491,LEAH,BROWN,Neonatology,Pediatrics,Active,1,1,1,1,54385.39
+1966667606,LIAM,CLARK,Internal Medicine,Medicine,Active,1,1,1,1,815207.76
+1973748969,LEAH,NGUYEN,Psychiatry,Psychiatry,Active,1,1,1,1,457971.46
+1975001706,NOAH,SHAH,Psychiatry,Psychiatry,Active,1,1,1,1,841380.27
+1984257992,MAYA,CHEN,Orthopedic Surgery,Surgery,Active,1,1,1,1,626817.28
+1987801572,ARJUN,MOORE,Pediatrics,Pediatrics,Active,1,1,1,1,503512.29
+1994999393,ARJUN,CHEN,Urology,Surgery,Active,1,1,1,1,755923.39
+1995562059,ARJUN,CHEN,Neonatology,Pediatrics,Active,1,1,1,1,374709.34
+1996065300,RYAN,BROWN,Diagnostic Radiology,Radiology,Active,1,1,1,1,714146.95
+2005281276,ARJUN,SINGH,Psychiatry,Psychiatry,Active,1,1,1,1,171011.98
+2010651331,SOFIA,CLARK,Diagnostic Radiology,Radiology,Active,1,1,1,1,416027.39
+2014294013,MATEO,DAVIS,Psychiatry,Psychiatry,Active,1,1,1,1,619063.01
+2015851746,SOFIA,SHAH,Pediatrics,Pediatrics,Active,1,1,1,1,237975.53
+2026064743,DANIEL,CLARK,Urology,Pediatrics,Active,1,1,1,1,152584.83
+2031277223,LIAM,NGUYEN,Urology,Surgery,Terminated,1,1,0,0,0
+2033173933,ELENA,CHEN,Neonatology,Psychiatry,Active,1,1,1,1,734579.43
+2046618395,NORA,SHAH,Neonatology,Pediatrics,Active,1,1,1,1,139442.88
+2054235736,ARJUN,JOHNSON,Diagnostic Radiology,Radiology,Active,1,1,1,1,802915.42
+2056829965,ETHAN,MOORE,General Surgery,Surgery,Active,1,1,1,1,833919.11
+2062397262,OMAR,JOHNSON,Diagnostic Radiology,Radiology,Active,1,1,1,1,789428.8
+2064138367,RYAN,NGUYEN,Internal Medicine,Medicine,Active,1,1,1,1,859048.49
+2064842299,GRACE,PATEL,Cardiology,Psychiatry,Active,1,1,1,1,649775.05
+2067165722,DANIEL,SHAH,Nephrology,Medicine,Active,1,1,1,1,150350.45
+2074517139,SOFIA,ALI,Urology,Surgery,Active,1,1,1,1,385565.1
+2079290492,AVA,RIVERA,Psychiatry,Psychiatry,Active,1,1,1,1,740089.25
+2085016576,MATEO,NGUYEN,Psychiatry,Psychiatry,Active,1,1,1,1,530369.2
+2086688266,ARJUN,BROWN,General Surgery,Surgery,Active,1,1,1,1,435175.09
+2086803477,ELENA,RIVERA,Psychiatry,Psychiatry,Active,1,1,0,0,0
+2090034861,LUCAS,MARTINEZ,Pediatrics,Pediatrics,Active,1,1,1,1,339681.67
+2093796607,SOFIA,LOPEZ,Diagnostic Radiology,Radiology,Active,1,1,1,1,454815.11
+2094353341,GRACE,CLARK,Cardiology,Medicine,Active,1,1,1,1,197505.62
+2095396216,NORA,MARTINEZ,Pediatrics,Pediatrics,Active,1,1,1,1,752953.02
+2098593173,LUCAS,DAVIS,General Surgery,Surgery,Active,1,1,1,1,397912.92
+2101226910,ELENA,WONG,Psychiatry,Psychiatry,Active,1,1,1,1,353487.29
+2105566139,MATEO,PATEL,Psychiatry,Psychiatry,Active,1,1,1,1,833539.11
+2110371293,ARJUN,TORRES,Urology,Surgery,Active,1,1,1,1,877281.61
+2113826756,KENJI,DAVIS,Pediatrics,Pediatrics,Active,1,1,1,1,439940.1
+2114262589,ETHAN,KHAN,General Surgery,Surgery,Active,1,1,0,0,0
+2116155948,LIAM,KHAN,Urology,Surgery,Active,1,1,1,1,228018.0
+2120750114,LIAM,SHAH,Psychiatry,Psychiatry,Active,1,1,1,1,467752.08
+2134936188,ARJUN,JOHNSON,Neonatology,Pediatrics,Active,1,1,1,1,167106.59
+2136968163,LUCAS,SINGH,Internal Medicine,Medicine,Active,1,1,1,1,178309.29
+2148465646,KENJI,JOHNSON,Pediatrics,Pediatrics,,1,0,1,1,837637.28
+2149368997,KENJI,PATEL,Psychiatry,Psychiatry,Active,1,1,1,1,391403.24
+2157173206,SOFIA,PATEL,Pediatrics,Pediatrics,Terminated,1,1,1,1,883101.25
+2160481752,GRACE,ALI,Diagnostic Radiology,Surgery,Active,1,1,1,1,401398.01
+2170281408,ELENA,MOORE,Diagnostic Radiology,Radiology,Active,1,1,1,1,626281.91
+2177852896,ETHAN,JOHNSON,Orthopedic Surgery,Surgery,Active,1,1,1,1,740056.42
+2182037780,NORA,MOORE,Internal Medicine,Medicine,Active,1,1,0,0,0
+2182337495,NORA,MOORE,Orthopedic Surgery,Surgery,Active,1,1,1,1,651938.86
+2183046996,LIAM,GARCIA,Diagnostic Radiology,Radiology,Active,1,1,1,1,885507.98
+2187072865,AISHA,ALI,General Surgery,Surgery,Active,1,1,1,1,765345.92
+2197889779,KENJI,SHAH,Diagnostic Radiology,Radiology,Active,1,1,1,1,676827.55
+2199758170,ETHAN,RIVERA,Cardiology,Medicine,Active,1,1,1,1,507851.93
+2207100217,LEAH,RIVERA,Psychiatry,Psychiatry,Active,1,1,1,1,227723.37
+2209593518,KENJI,WONG,Psychiatry,Psychiatry,Active,1,1,1,1,258387.26
+2214066500,GRACE,BROWN,Pediatrics,Pediatrics,Active,1,1,1,1,212784.92
+2214895130,LUCAS,CHEN,General Surgery,Surgery,Terminated,1,1,1,1,438565.29
+2216893638,LEAH,JOHNSON,Neonatology,Pediatrics,Active,1,1,1,1,109444.94
+2218501635,MAYA,SINGH,Neonatology,Pediatrics,Active,1,1,1,1,657626.3
+2222231054,LEAH,JOHNSON,Orthopedic Surgery,Surgery,Active,1,1,1,1,494617.97
+2225179086,ELENA,BROWN,Pediatrics,Pediatrics,Active,1,1,1,1,263255.61
+2225358417,GRACE,LOPEZ,Urology,Surgery,Active,1,1,1,1,601443.46
+2226567669,MAYA,CLARK,Pediatrics,Pediatrics,Active,1,1,1,1,351302.34
+2226838854,MAYA,WONG,Diagnostic Radiology,Radiology,Active,1,1,1,1,81529.67
+2231981897,NORA,BROWN,Cardiology,Medicine,Active,1,1,1,1,262848.05
+2240824005,KENJI,RIVERA,Urology,Psychiatry,Active,1,1,1,1,697669.99
+2242388496,DANIEL,ALI,Diagnostic Radiology,Radiology,Active,1,1,0,0,0
+2258815374,NOAH,BROWN,Neonatology,Pediatrics,Active,1,1,1,1,506818.47
+2262655113,AVA,RIVERA,Cardiology,Medicine,Active,1,1,1,1,657198.33
+2263689707,PRIYA,TORRES,Pediatrics,Pediatrics,Active,1,1,1,1,315414.55
+2263838064,OMAR,LEE,Neonatology,Pediatrics,Active,1,1,1,1,307771.07
+2271286397,NOAH,KHAN,Urology,Surgery,Active,1,1,1,1,743838.7
+2273545493,GRACE,CLARK,Diagnostic Radiology,Radiology,Active,1,1,1,1,224578.29
+2277221703,LUCAS,LOPEZ,Psychiatry,Psychiatry,Active,1,1,1,1,568840.9
+2287431524,AISHA,BROWN,Psychiatry,Psychiatry,Active,1,1,0,0,0
+2298259526,ELENA,MOORE,Diagnostic Radiology,Radiology,Active,1,1,0,0,0
+2300119726,MAYA,TORRES,Diagnostic Radiology,Radiology,Active,1,1,1,1,651127.33
+2300244714,LUCAS,DAVIS,Diagnostic Radiology,Radiology,Active,1,1,1,1,413047.31
+2302146560,ELENA,ALI,Internal Medicine,Medicine,Active,1,1,1,1,850340.89
+2310742798,LEAH,PATEL,Neonatology,Pediatrics,Active,1,1,1,1,530850.99
+2314986433,AVA,PATEL,Pediatrics,Pediatrics,Active,1,1,1,1,73095.51
+2317810804,MAYA,CHEN,Pediatrics,Pediatrics,Terminated,1,1,1,1,574928.48
+2319314912,LEAH,NGUYEN,Diagnostic Radiology,Radiology,Active,1,1,0,0,0
+2335494656,MAYA,ALI,Psychiatry,Psychiatry,Active,1,1,1,1,743648.11
+2348740160,GRACE,NGUYEN,General Surgery,Surgery,Active,1,1,1,1,796056.6
+2350208023,NOAH,RIVERA,Psychiatry,Psychiatry,Terminated,1,1,0,0,0
+2357790718,GRACE,GARCIA,Diagnostic Radiology,Radiology,Active,1,1,1,1,557453.93
+2371834401,LUCAS,ALI,Neonatology,Medicine,Active,1,1,1,1,217345.3
+2383465780,AISHA,KIM,Psychiatry,Psychiatry,Active,1,1,1,1,810288.85
+2384066652,KENJI,NGUYEN,Psychiatry,Psychiatry,Active,1,1,1,1,718743.49
+2393483567,LUCAS,SHAH,Internal Medicine,Medicine,Active,1,1,1,1,786060.54
+2396907844,LUCAS,LEE,Psychiatry,Psychiatry,Active,1,1,0,0,0
+2401557782,NORA,KIM,Psychiatry,Psychiatry,Active,1,1,1,1,159009.44
+2401658200,PRIYA,MOORE,Neonatology,Pediatrics,Active,1,1,1,1,804442.79
+2405377351,NOAH,MARTINEZ,Diagnostic Radiology,Radiology,Active,1,1,1,1,774531.91
+2409097435,MATEO,MARTINEZ,Internal Medicine,Pediatrics,Active,1,1,1,1,408463.88
+2420438055,AISHA,KIM,Urology,Surgery,Active,1,1,1,1,66127.55
+2420593040,LIAM,LEE,Neonatology,Pediatrics,Active,1,1,1,1,463036.71
+2422583130,PRIYA,CHEN,Psychiatry,Psychiatry,Active,1,1,1,1,425822.25
+2429444013,MATEO,SHAH,Nephrology,Medicine,Active,1,1,1,1,886226.18
+2429671755,DANIEL,SINGH,Psychiatry,Psychiatry,Active,1,1,1,1,403387.36
+2431027863,KENJI,KIM,Diagnostic Radiology,Radiology,Active,1,1,1,1,580705.73
+2433036540,MAYA,BROWN,Diagnostic Radiology,Radiology,Active,1,1,1,1,488079.33
+2435346244,AISHA,SINGH,Psychiatry,Psychiatry,Active,1,1,1,1,339275.58
+2441343276,MEI,DAVIS,Internal Medicine,Medicine,Active,1,1,1,1,96267.93
+2444328308,MATEO,WONG,Neonatology,Pediatrics,,1,0,1,1,431713.53
+2445877170,MEI,LOPEZ,Psychiatry,Psychiatry,Active,1,1,1,1,890650.07
+2447012040,OMAR,SINGH,Orthopedic Surgery,Radiology,Active,1,1,1,1,536195.57
+2466609932,MEI,CHEN,Diagnostic Radiology,Radiology,Active,1,1,1,1,786393.72
+2468071545,MEI,KIM,Diagnostic Radiology,Radiology,Active,1,1,1,1,258518.65
+2471324758,GRACE,DAVIS,Pediatrics,Pediatrics,Active,1,1,1,1,453943.42
+2472099938,LUCAS,LEE,Orthopedic Surgery,Surgery,Active,1,1,1,1,892367.09
+2478137674,LUCAS,SHAH,Neonatology,Pediatrics,Active,1,1,1,1,628578.3
+2478985627,MEI,LEE,Cardiology,Medicine,Active,1,1,1,1,864367.57
+2482070010,MEI,MOORE,Cardiology,Medicine,Active,1,1,1,1,334157.16
+2484631223,LUCAS,KIM,Psychiatry,Psychiatry,Active,1,1,1,1,429084.92
+2484677374,KENJI,JOHNSON,Orthopedic Surgery,Surgery,Active,1,1,1,1,479269.32
+2496499098,NOAH,LOPEZ,Diagnostic Radiology,Radiology,,1,0,1,1,600029.03
+2498218272,LUCAS,BROWN,Neonatology,Pediatrics,Active,1,1,1,1,192960.08
+2498926650,LEAH,GARCIA,Psychiatry,Psychiatry,Active,1,1,0,0,0
+2502296124,AVA,GARCIA,Pediatrics,Pediatrics,Active,1,1,1,1,706516.75
+2505331589,DANIEL,MOORE,Nephrology,Medicine,Active,1,1,1,1,178501.62
+2510162243,MATEO,MOORE,Psychiatry,Psychiatry,Active,1,1,1,1,589894.4
+2519398285,AVA,KHAN,Pediatrics,Pediatrics,Active,1,1,1,1,133289.66
+2520885478,LUCAS,ALI,Urology,Surgery,Active,1,1,1,1,213073.82
+2521328338,KENJI,MOORE,Diagnostic Radiology,Radiology,Active,1,1,1,1,282930.26
+2521570434,ARJUN,GARCIA,Orthopedic Surgery,Surgery,Terminated,1,1,0,0,0
+2524077841,KENJI,LEE,Internal Medicine,Medicine,Active,1,1,1,1,509373.79
+2527758413,DANIEL,GARCIA,Diagnostic Radiology,Pediatrics,Active,1,1,1,1,393347.36
+2527858544,MATEO,LEE,Psychiatry,Psychiatry,Active,1,1,1,1,339602.55
+2528953922,ELENA,RIVERA,Diagnostic Radiology,Surgery,Active,1,1,1,1,810114.99
+2530385675,AISHA,NGUYEN,Internal Medicine,Medicine,Active,1,1,1,1,205268.59
+2544518956,PRIYA,PATEL,General Surgery,Surgery,Active,1,1,1,1,324549.37
+2545588453,AVA,DAVIS,Internal Medicine,Medicine,Active,1,1,1,1,396369.72
+2552314918,SOFIA,SINGH,Psychiatry,Psychiatry,Active,1,1,0,0,0
+2553942378,SOFIA,CHEN,Urology,Surgery,Active,1,1,1,1,689531.48
+2554947178,LIAM,ALI,Pediatrics,Pediatrics,Active,1,1,1,1,729839.88
+2558867539,ARJUN,ALI,Psychiatry,Psychiatry,Active,1,1,1,1,366570.9
+2565044817,NORA,LOPEZ,Nephrology,Medicine,,1,0,1,1,775780.84
+2565118108,PRIYA,SHAH,Psychiatry,Psychiatry,Active,1,1,1,1,859720.73
+2567700283,LUCAS,SHAH,Diagnostic Radiology,Radiology,Active,1,1,1,1,71566.15
+2569092754,OMAR,KHAN,General Surgery,Surgery,Active,1,1,0,0,0
+2569998802,NORA,KIM,Cardiology,Medicine,Active,1,1,1,1,796537.4
+2570132904,PRIYA,JOHNSON,Psychiatry,Psychiatry,Active,1,1,1,1,808686.36
+2571775149,LIAM,KIM,General Surgery,Surgery,Active,1,1,1,1,102864.62
+2571918269,MAYA,ALI,Urology,Surgery,Active,1,1,1,1,561360.18
+2577908272,ETHAN,CHEN,Diagnostic Radiology,Radiology,Active,1,1,1,2,703058.99
+2578317457,DANIEL,BROWN,Psychiatry,Psychiatry,Active,1,1,1,1,603818.27
+2590515187,ELENA,RIVERA,Diagnostic Radiology,Radiology,Active,1,1,1,1,876761.98
+2592712568,DANIEL,LOPEZ,Urology,Surgery,Active,1,1,1,1,240865.98
+2596363210,ETHAN,LOPEZ,Cardiology,Medicine,Active,1,1,1,1,141664.56
+2597010828,ETHAN,PATEL,Diagnostic Radiology,Radiology,Active,1,1,1,1,747954.95
+2599805621,DANIEL,MARTINEZ,Orthopedic Surgery,Surgery,Active,1,1,1,1,572288.07
+2603669096,ELENA,LEE,Pediatrics,Pediatrics,Terminated,1,1,1,1,568986.66
+2603859770,LIAM,LOPEZ,Psychiatry,Psychiatry,Active,1,1,1,1,737773.43
+2608331817,MATEO,MARTINEZ,Pediatrics,Pediatrics,Active,1,1,0,0,0
+2633312790,RYAN,SINGH,Cardiology,Medicine,Terminated,1,1,1,1,898998.07
+2635315312,ARJUN,DAVIS,Diagnostic Radiology,Radiology,Active,1,1,1,1,386673.25
+2637454994,AVA,BROWN,Nephrology,Medicine,Active,1,1,1,1,308350.78
+2639427881,MAYA,WONG,Orthopedic Surgery,Surgery,Active,1,1,1,1,510512.38
+2647436718,ARJUN,WONG,Neonatology,Pediatrics,Active,1,1,0,0,0
+2651269443,KENJI,DAVIS,Urology,Surgery,Active,1,1,1,1,99726.51
+2653755647,DANIEL,BROWN,Internal Medicine,Medicine,Active,1,1,1,1,750068.69
+2656124817,OMAR,DAVIS,Diagnostic Radiology,Radiology,Active,1,1,1,1,333550.19
+2658804341,MAYA,WONG,Urology,Surgery,Active,1,1,1,1,469032.52
+2662702895,MEI,KIM,Neonatology,Pediatrics,Active,1,1,1,1,691618.43
+2665939833,ELENA,CLARK,Neonatology,Pediatrics,Active,1,1,1,1,577620.43
+2667665063,NOAH,CLARK,General Surgery,Surgery,Active,1,1,1,1,843771.47
+2668327234,KENJI,WONG,Diagnostic Radiology,Radiology,Active,1,1,1,1,154903.25
+2676212022,NOAH,DAVIS,Diagnostic Radiology,Radiology,Active,1,1,1,1,651289.02
+2677418628,OMAR,WONG,Cardiology,Medicine,Active,1,1,1,1,346351.6
+2680443696,MATEO,SINGH,Orthopedic Surgery,Surgery,Active,1,1,1,1,422152.7
+2685662464,ETHAN,CLARK,Cardiology,Medicine,Active,1,1,0,0,0
+2695489957,PRIYA,MOORE,Psychiatry,Psychiatry,Active,1,1,1,1,323392.51
+2696325952,SOFIA,SHAH,Cardiology,Medicine,Active,1,1,1,1,381494.51
+2698478965,NOAH,KIM,Psychiatry,Psychiatry,Active,1,1,1,1,58456.41
+2700886007,NORA,BROWN,Psychiatry,Psychiatry,Active,1,1,1,1,503295.36
+2721264648,RYAN,GARCIA,Neonatology,Pediatrics,Active,1,1,1,1,488984.05
+2721753541,LIAM,TORRES,General Surgery,Surgery,Active,1,1,1,1,122379.23
+2724342664,MAYA,KHAN,Nephrology,Medicine,Active,1,1,1,1,654894.36
+2727790109,GRACE,LOPEZ,Internal Medicine,Medicine,Terminated,1,1,0,0,0
+2731217271,MAYA,SINGH,Urology,Surgery,Active,1,1,1,1,575459.34
+2734778485,MEI,CLARK,Psychiatry,Psychiatry,Active,1,1,1,1,536046.67
+2735866297,ELENA,GARCIA,Neonatology,Pediatrics,,1,0,1,1,621568.73
+2743490213,MAYA,MARTINEZ,Neonatology,Pediatrics,Active,1,1,1,1,789862.56
+2744890619,ETHAN,NGUYEN,Psychiatry,Psychiatry,Active,1,1,1,1,461545.78
+2758917837,MATEO,NGUYEN,Nephrology,Medicine,Active,1,1,0,0,0
+2759876222,AVA,JOHNSON,Diagnostic Radiology,Radiology,Active,1,1,1,1,520963.97
+2760849580,KENJI,PATEL,Diagnostic Radiology,Radiology,Active,1,1,1,1,163666.88
+2761228685,MEI,SHAH,Psychiatry,Psychiatry,Active,1,1,1,1,866947.28
+2766156543,OMAR,JOHNSON,Diagnostic Radiology,Radiology,Active,1,1,1,1,735309.84
+2766183067,RYAN,KIM,Nephrology,Medicine,Active,1,1,1,1,737152.32
+2769453145,AISHA,CHEN,Psychiatry,Psychiatry,Terminated,1,1,0,0,0
+2770171579,AISHA,SHAH,Neonatology,Pediatrics,Active,1,1,1,1,118976.47
+2772190346,LIAM,BROWN,Diagnostic Radiology,Radiology,Active,1,1,1,1,550003.54
+2773454014,LEAH,CHEN,Urology,Surgery,Active,1,1,1,1,508942.75
+2775478128,MATEO,GARCIA,Neonatology,Pediatrics,Active,1,1,1,1,127371.32
+2778487282,ETHAN,ALI,Neonatology,Pediatrics,Active,1,1,1,1,698531.55
+2781891371,MAYA,CLARK,Psychiatry,Psychiatry,Active,1,1,1,1,378738.38
+2782911467,RYAN,TORRES,Psychiatry,Psychiatry,Active,1,1,1,1,343463.02
+2784271142,RYAN,LEE,Psychiatry,Psychiatry,Active,1,1,1,1,215416.92
+2787005059,LIAM,WONG,Psychiatry,Psychiatry,Active,1,1,1,1,872202.03
+2787956541,LUCAS,SHAH,Internal Medicine,Psychiatry,Active,1,1,1,1,763273.92
+2792499123,MEI,KIM,Pediatrics,Pediatrics,Active,1,1,1,1,363900.08
+2794728461,ARJUN,ALI,Psychiatry,Psychiatry,Active,1,1,1,1,147819.17
+2797279850,OMAR,SHAH,Orthopedic Surgery,Surgery,Active,1,1,1,1,697658.55
+2798079358,MATEO,LEE,Nephrology,Medicine,Active,1,1,1,1,794441.33
+2801624562,OMAR,NGUYEN,Diagnostic Radiology,Radiology,Active,1,1,1,1,797894.27
+2805891134,OMAR,SHAH,Psychiatry,Psychiatry,Active,1,1,1,1,754171.99
+2808562716,NORA,KHAN,Diagnostic Radiology,Radiology,Terminated,1,1,0,0,0
+2809733977,AISHA,DAVIS,Diagnostic Radiology,Radiology,Active,1,1,1,1,801341.87
+2811288010,SOFIA,LOPEZ,Urology,Surgery,Active,1,1,1,1,550559.07
+2812604223,ARJUN,JOHNSON,Neonatology,Pediatrics,Active,1,1,1,1,474003.21
+2823004785,DANIEL,CLARK,Psychiatry,Psychiatry,Active,1,1,1,1,693075.95
+2829310277,AVA,LEE,Psychiatry,Psychiatry,Terminated,1,1,1,1,81276.64
+2837770140,ARJUN,WONG,Diagnostic Radiology,Radiology,Active,1,1,1,2,357392.67
+2841687843,MATEO,MOORE,General Surgery,Surgery,Active,1,1,1,1,492399.25
+2846022350,DANIEL,ALI,Cardiology,Medicine,Active,1,1,1,1,614826.97
+2846081067,PRIYA,NGUYEN,Psychiatry,Psychiatry,Active,1,1,1,1,202781.89
+2850821481,ELENA,JOHNSON,Diagnostic Radiology,Radiology,Active,1,1,1,1,662028.47
+2852398686,LIAM,NGUYEN,Pediatrics,Pediatrics,Active,1,1,1,1,509671.69
+2853615302,MEI,KIM,Nephrology,Medicine,Active,1,1,0,0,0
+2853664987,AISHA,CLARK,Pediatrics,Pediatrics,Active,1,1,1,1,581500.5
+2854777259,ETHAN,JOHNSON,Urology,Surgery,Active,1,1,1,1,810188.06
+2854870997,NORA,DAVIS,Psychiatry,Psychiatry,Active,1,1,1,1,530899.38
+2868339013,LEAH,TORRES,Pediatrics,Pediatrics,Active,1,1,1,1,612935.47
+2872774346,NORA,LEE,Psychiatry,Psychiatry,Active,1,1,0,0,0
+2874034509,MEI,BROWN,Pediatrics,Pediatrics,Active,1,1,1,2,174832.54
+2876532690,AVA,ALI,Diagnostic Radiology,Radiology,Active,1,1,1,1,369919.98
+2879374165,LIAM,TORRES,Diagnostic Radiology,Radiology,Active,1,1,1,1,404938.88
+2881435368,NORA,JOHNSON,Psychiatry,Psychiatry,Active,1,1,1,1,70448.4
+2881914859,KENJI,NGUYEN,Diagnostic Radiology,Radiology,Active,1,1,1,1,491103.25
+2884247455,NOAH,KHAN,General Surgery,Surgery,Active,1,1,1,1,731503.38
+2884443104,ELENA,ALI,Urology,Surgery,Active,1,1,0,0,0
+2885102725,DANIEL,KIM,Neonatology,Pediatrics,Active,1,1,0,0,0
+2885685570,GRACE,RIVERA,Neonatology,Pediatrics,Active,1,1,1,1,669096.89
+2886239245,LIAM,LEE,Neonatology,Pediatrics,Active,1,1,1,1,663318.39
+2889373462,RYAN,PATEL,Diagnostic Radiology,Radiology,Active,1,1,1,1,714832.82
+2890429022,MEI,KHAN,Nephrology,Medicine,Active,1,1,1,1,602525.54
+2892583206,ELENA,KHAN,Nephrology,Medicine,Active,1,1,1,1,282307.5
+2895009753,NOAH,ALI,Neonatology,Pediatrics,Active,1,1,1,1,561114.24
+2902770389,LUCAS,LOPEZ,Diagnostic Radiology,Radiology,Active,1,1,1,1,269244.15
+2902771676,LIAM,GARCIA,Diagnostic Radiology,Radiology,Terminated,1,1,1,1,526887.7
+2902959396,NOAH,LEE,Internal Medicine,Medicine,Active,1,1,1,1,805698.63
+2905814770,LIAM,NGUYEN,Neonatology,Pediatrics,Active,1,1,1,1,729210.15
+2910858994,LUCAS,RIVERA,Psychiatry,Psychiatry,Active,1,1,1,1,432439.98
+2911665539,MEI,MARTINEZ,Diagnostic Radiology,Radiology,Active,1,1,1,1,899355.59
+2915594289,GRACE,CHEN,Orthopedic Surgery,Surgery,Active,1,1,1,1,101537.18
+2917693675,ELENA,CHEN,General Surgery,Surgery,Active,1,1,1,1,765357.43
+2927033524,MAYA,KIM,Psychiatry,Psychiatry,Active,1,1,1,1,766072.87
+2931572798,NOAH,MOORE,Psychiatry,Psychiatry,Active,1,1,1,1,101148.78
+2933410161,ELENA,WONG,Diagnostic Radiology,Radiology,Active,1,1,1,1,347786.56
+2947055168,LEAH,RIVERA,Psychiatry,Psychiatry,Active,1,1,1,1,231674.34
+2947386464,SOFIA,GARCIA,Neonatology,Pediatrics,Active,1,1,1,1,407052.76
+2954500908,PRIYA,MARTINEZ,Psychiatry,Psychiatry,Active,1,1,1,1,881381.27
+2956878336,MATEO,GARCIA,Urology,Psychiatry,Active,1,1,1,1,479483.4
+2959310345,MAYA,CHEN,Psychiatry,Medicine,Active,1,1,1,1,89991.94
+2965917133,MEI,LEE,Neonatology,Pediatrics,Active,1,1,1,1,829445.94
+2969664160,AVA,SINGH,Internal Medicine,Medicine,Active,1,1,1,1,834141.03
+2976438152,DANIEL,KIM,Diagnostic Radiology,Radiology,Terminated,1,1,0,0,0
+2978292219,ELENA,MOORE,Nephrology,Medicine,Active,1,1,1,1,210986.49
+2980841243,NOAH,KIM,Psychiatry,Psychiatry,Active,1,1,1,1,89674.9
+2990235576,RYAN,NGUYEN,Pediatrics,Pediatrics,Active,1,1,1,1,329188.66
+2990413793,RYAN,LEE,General Surgery,Surgery,Active,1,1,1,1,859340.02
+2994717462,GRACE,TORRES,Urology,Surgery,Active,1,1,1,1,423242.19
+2996112530,MEI,SINGH,Neonatology,Pediatrics,Active,1,1,1,1,65829.41
